@@ -1,6 +1,6 @@
 cask "voicekey" do
-  version "1.2.0"
-  sha256 "0b51a2c7b4c4372db3a1e9d6b1e5b29bc253a114fbb1dcb3e054eda533710caf"
+  version "1.2.1"
+  sha256 "c978f722a38a900c65349733946fd85ef6a739777a8ebb8855eec0adabd5bb44"
 
   url "https://github.com/jeremiah123-luma/voicekey/releases/download/v#{version}/VoiceKey-#{version}-macOS.zip"
   name "VoiceKey"
