@@ -1,6 +1,6 @@
 cask "live-wallpaper" do
-  version "2.0.0"
-  sha256 "ff602dbe6dcfa2ac18bb73b52cd175d735922fab580477c0774b28fe56864304"
+  version "2.0.1"
+  sha256 "141edf44f2c58b6d8db5cff3435b5bc3b820944711faf143c8c646570975c051"
 
   url "https://github.com/jeremiah123-luma/live-wallpaper/releases/download/v#{version}/LiveWallpaper.dmg"
   name "Live Wallpaper"
