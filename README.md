@@ -1,6 +1,7 @@
 # jeremiah123-luma's Homebrew tap
 
 ```sh
+brew trust jeremiah123-luma/tap      # Homebrew 7 asks you to trust a new tap once
 brew install --cask jeremiah123-luma/tap/voicekey
 ```
 
